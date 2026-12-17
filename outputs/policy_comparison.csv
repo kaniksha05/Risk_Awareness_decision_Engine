@@ -1,0 +1,6 @@
+policy,avg_reward,win_rate,draw_rate,loss_rate,bust_rate,hits_per_episode
+Random Policy,-0.39471,0.28219,0.04090,0.67690,0.31240,0.68922
+Always Stick (Zero-Risk),-0.18254,0.38468,0.04810,0.56722,0.00000,0.00000
+Aggressive (Hit < 20),-0.34814,0.29831,0.05524,0.64645,0.62062,1.41648
+Rule-Based (Stick ≥ 17),-0.07590,0.41178,0.10054,0.48768,0.28164,0.90668
+Learned Q-Policy (3-Seed),-0.04408,0.43249,0.09094,0.47658,0.18986,0.74511
